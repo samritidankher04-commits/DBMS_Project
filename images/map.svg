@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#e9ecef"/>
+  <rect x="50" y="50" width="500" height="300" fill="#dee2e6" rx="5" ry="5"/>
+  <circle cx="300" cy="200" r="10" fill="#4a00e0"/>
+  <path d="M300,200 L300,170 A10,10 0 1,1 310,180 Z" fill="#4a00e0"/>
+  <text x="300" y="230" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">WebWaveDigital Office</text>
+  <line x1="100" y1="150" x2="500" y2="150" stroke="#adb5bd" stroke-width="2"/>
+  <line x1="100" y1="250" x2="500" y2="250" stroke="#adb5bd" stroke-width="2"/>
+  <line x1="200" y1="100" x2="200" y2="300" stroke="#adb5bd" stroke-width="2"/>
+  <line x1="400" y1="100" x2="400" y2="300" stroke="#adb5bd" stroke-width="2"/>
+</svg>
